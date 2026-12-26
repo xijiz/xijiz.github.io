@@ -1,180 +1,212 @@
-<html>
-<meta charset="UTF-8">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <title>Xiangji Zeng 曾祥极</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>曾祥极 | Xiangji Zeng</title>
+  <meta name="description" content="曾祥极，快手科技风控算法工程师。个人经历、研究论文、博客、书籍和活动。">
+  <link rel="stylesheet" href="static/site.css">
+  <script defer src="static/js/papers.js"></script>
+  <script defer src="static/js/art.js"></script>
+  <script defer src="static/js/site.js"></script>
 </head>
-<style>
-    .background{
-        margin: 0 auto;
-        padding: 5px 5px 5px 5px;
-        width:90%;
-        z-index:-10;
-        zoom: 1;
-        background: url(static/img/background.svg) no-repeat;
-        background-size:100% 100%;
-        -o-background-size: 100% 100%;
-        -webkit-background-size: 100% 100%;
-        background-size:cover;
-        background-position: center 0;
-    }
-    .paragraph{
-        margin: 0 auto;
-        width: 85%;
-    }
-    hr{
-        margin-top: 50px;
-        margin-bottom: 30px;
-        width: 90%;
-    }
-    li{
-        list-style-type: none;
-    }
-    a{
-        text-decoration: none;
-        color: rgb(0, 110, 255);
-    }
-</style>
 <body>
-    <div class="background">
-        <img src="static/img/head.jpg" style="width:100px; margin:10px;float: left;" />
-        <br/>
-        <p><h1 style="color: white;">Xiangji Zeng 曾祥极</h1></p>
-        <p><h4 style="color: white;">xijiz@qq.com</h4></p>
-        <div>
-            <a href="https://www.linkedin.com/in/xiangji-zeng-81826b188"><img width="15px" src="static/img/linkedin_logo.svg"/></a>
-            <a href="https://github.com/xijiz"><img width="15px" src="static/img/github_logo.svg"/></a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  </svg>
+  <div id="site">
+    <header>
+      <a class="brand" href="#about">
+        <svg class="mark" viewBox="0 0 54 36" aria-hidden="true" fill="currentColor">
+          <path d="M0 33 24 3h9L9 33zm0-30h9l8 10-4.5 5.6zm17 23 4.5-5.6 5 6.3L45.5 3h8.4l-24 30h-7.3z"/>
+          <path d="M33.8 33 39 26.5h14V33zM34 3h9.4l-5.2 6.5h-9.4z"/>
+        </svg>
+        Xiangji Zeng
+      </a>
+      <nav class="tabs" aria-label="栏目">
+        <a href="#about" data-en="About">个人经历</a>
+        <a href="#papers" data-en="Papers">论文</a>
+        <a href="#blog" data-en="Blog">博客</a>
+        <a href="#books" data-en="Books">书籍</a>
+        <a href="#events" data-en="Events">活动</a>
+      </nav>
+      <a class="lang" href="#en/about" lang="en" aria-label="Switch to English">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        <span data-en="中文">EN</span>
+      </a>
+    </header>
+
+    <main>
+      <section id="about">
+        <div class="intro">
+          <div>
+            <h1><b data-en="Xiangji Zeng">曾祥极</b> <span data-en="曾祥极">Xiangji Zeng</span></h1>
+            <p data-en="I start with real-world problems in ad safety and look for more efficient ways to solve them, so the same resources can deliver more value.">我从广告安全中的真实问题出发，寻找更高效的解法，让同样的投入创造更大价值。</p>
+            <div class="contacts">
+              <a href="mailto:xijiz@qq.com">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+                xijiz@qq.com
+              </a>
+              <a href="https://scholar.google.com/citations?user=680xDzoAAAAJ&amp;hl=en" aria-label="Google Scholar">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9 12 4l11 5-11 5L1 9Zm4 2v6q7 5 14 0v-6m3-1v7"/></svg>
+                <span>Google Scholar</span>
+              </a>
+              <a href="https://github.com/xijiz" aria-label="GitHub">
+                <img src="static/img/github_logo.svg" class="github" alt=""><span>GitHub</span>
+              </a>
+            </div>
+          </div>
+          <canvas aria-hidden="true"></canvas>
         </div>
-    </div>
-    <div style="clear: both;"></div>
-    <div class="paragraph" style="background-color: rgb(255, 255, 255);padding: 10px;">
-        <h2 style="background-color:rgb(255, 255, 255);color: rgb(0, 0, 0);padding: 5px 1px 5px 2px;">Biography</h2>
-        <p>
-            I am a third-year master student of computer science at Zhejiang University.
-            I am very fortunate to be advised by <a href="https://person.zju.edu.cn/zhangyin/774246.html">Prof. Yin Zhang</a>.
-            I dedicate myself to a long-term goal, which is to understand the difference of understanding the world between the brain and the machine.
-            Specifically, I am familiar with information extraction, especially named entity recognition and event extraction.
-            These areas are a small step to push this problem a bit.
-            Besides, I have some attempts in commonsense reasoning that are but not limited to psychology.
-            I want to figure out what mechanism makes the brain to think and express desires and emotions.
-        </p>
-        <p>
-            <b>Keywords:</b> Natural Language Processing, Affective Computing, and Information Extraction.
-        </p>
-    </div>
-    <div class="paragraph" style="background-color: rgb(255, 255, 255);padding: 10px;">
-        <h2 style="background-color:rgb(255, 255, 255);color: rgb(0, 0, 0);padding: 5px 1px 5px 2px;">Publications</h2>
-            <div style="float: left;">
-                <img style="height:100px;width:250px;padding:2px;" src="static/img/cfgen.png" />
-            </div>
-            <div style="margin-left:270px;">
-                <p>
-                    <h4>Counterfactual Generator: A Weakly-Supervised Method for Named Entity Recognition.</h4>
-                    <b>Xiangji Zeng*</b>, Yunliang Li, Yuchen Zhai, Yin Zhang. <a href="https://www.aclweb.org/anthology/2020.emnlp-main.590/">EMNLP 2020</a>. <a href="paper/cfgen.pdf">[PDF]</a>
-                </p>
-                <div style="clear: both;"></div>
-            </div>
-    </div>
-    <div class="paragraph" style="background-color: rgb(255, 255, 255);padding: 10px;">
-        <h2 style="background-color:rgb(255, 255, 255);color: rgb(0, 0, 0);padding: 5px 1px 5px 2px;">Blog Posts</h2>
-        <ul style="columns: 2;-webkit-columns: 2;-moz-columns: 2;">
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/commonsense-reasoning-in-psychology.html" target = "blank">Commonsense Reasoning in Psychology</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Dec 3, 2020</span>
-                </h3>
-                <div style="clear: both;"></div>
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/what-is-understanding.html" target = "blank">什么是理解？</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Jul 7, 2019</span>
-                </h3>
-                <!-- <p>一次对理解本质的思考</p> -->
-                <div style="clear: both;"></div>
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/information-security-in-nlp.html" target = "blank">自然语言中的信息安全</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Jun 20, 2019</span>
-                </h3>
-                <!-- <p>自然语言处理技术中的安全问题</p> -->
-                <div style="clear: both;"></div>
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/nas-in-automl.html" target = "blank">自动机器学习中的架构设计</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Jun 15, 2019</span>
-                </h3>
-                <!-- <p>我们能否让机器自动设计模型？</p> -->
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/naive-python-2-berkeley-ray.html" target = "blank">Berkeley Ray与原生Python的对比</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">May 18, 2019</span>
-                </h3>
-                <!-- <p>如何利用Python快速进行分布式计算</p> -->
-                <div style="clear: both;"></div>
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/constraint-is-free.html" target = "blank">约束即解放</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Oct 17, 2018</span>
-                </h3>
-                <!-- <p>我们真的需要自由吗？</p> -->
-                <div style="clear: both;"></div>
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/sqlite3-query-planing.html" target = "blank">SQLite3查询器的工作原理</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Sept 4, 2018</span>
-                </h3>
-                <!-- <p>数据库如何执行SQL</p> -->
-                <div style="clear: both;"></div>
-            </li>
-            <li>
-                <h3 style="float: left;">
-                    <a href="post/unknown-and-uncertainty.html" target = "blank">未知与不确定性</a>
-                    <span style="font-size: 15px;color: darkgray;font-weight: normal;">Jul 4, 2018</span>
-                </h3>
-                <!-- <p>生活的乐趣就在于不确定性</p> -->
-                <div style="clear: both;"></div>
-            </li>
+        <div class="overview">
+          <section class="career">
+            <h2 data-en="Work &amp; education">工作与教育</h2>
+            <ol>
+              <li>
+                <a class="logo kuaishou" href="https://www.kuaishou.com/official/material-lib" aria-label="快手网站" title="图片来自快手网站 (kuaishou.com)"><img src="static/img/org/kuaishou.png" alt=""></a>
+                <div><h3 data-en="Kuaishou Technology">快手科技</h3><p data-en="Risk Control Algorithm Engineer">风控算法工程师</p></div>
+                <span class="date" data-en="2021 — Present">2021 — 至今</span>
+              </li>
+              <li>
+                <a class="logo zju" href="https://www.zju.edu.cn/xxbs/list.htm" aria-label="浙江大学" title="图片来自浙江大学"><img src="static/img/org/zju.png" alt=""></a>
+                <div><h3 data-en="Zhejiang University">浙江大学</h3><p data-en="Master’s in Computer Science">计算机硕士</p></div>
+                <span class="date">2018 — 2021</span>
+              </li>
+              <li>
+                <a class="logo neepu" href="https://www.neepu.edu.cn/" aria-label="东北电力大学" title="图片来自东北电力大学"><img src="static/img/org/neepu.png" alt=""></a>
+                <div><h3 data-en="Northeast Electric Power University">东北电力大学</h3><p data-en="Bachelor’s in Electrical Engineering">电气工程本科</p></div>
+                <span class="date">2014 — 2018</span>
+              </li>
+            </ol>
+          </section>
+          <section class="news">
+            <h2 data-en="Recent updates">近期动态</h2>
+            <ul>
+              <li><a href="#events">
+                <div class="thumb event-thumb"><img src="static/img/works/aicon.png" alt=""></div>
+                <div><div class="meta"><time datetime="2026-12">2026.12</time><span data-en="Event">活动</span></div>
+                  <h3 data-en="A talk on ad moderation at AICon Beijing">在 AICon 北京站分享广告风控实践</h3></div>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+              </a></li>
+              <li><a href="#books">
+                <div class="thumb book-thumb"><img src="static/img/works/book.jpg" alt=""></div>
+                <div><div class="meta"><time datetime="2026-11">2026.11</time><span data-en="Book">书籍</span></div>
+                  <h3><span data-en="Co-authored Governing the LLM Era">合著《大模型风控：</span><span data-en="">技术原理与工程实践》</span></h3></div>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+              </a></li>
+              <li><a href="#papers">
+                <div class="thumb paper-thumb"><img src="static/img/works/blm-guard.png" alt=""></div>
+                <div><div class="meta"><time datetime="2026-03">2026.03</time><span data-en="Paper">论文</span></div>
+                  <h3><span data-en="BLM-Guard published at AAAI 2026">多模态广告审核论文 </span><span data-en="">BLM-Guard 发表于 AAAI 2026</span></h3></div>
+                <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+              </a></li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="page" id="papers">
+        <div class="section-head">
+          <h1 data-en="Papers">论文</h1>
+          <a class="action" href="https://scholar.google.com/citations?user=680xDzoAAAAJ&amp;hl=en">Google Scholar <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <ol class="papers"></ol>
+      </section>
+      <section class="page" id="blog">
+        <div class="section-head"><h1 data-en="Blog">博客</h1></div>
+        <ul class="posts">
+          <li><a href="post/commonsense-reasoning-in-psychology.html">
+            <time datetime="2020-12-03">2020.12.03</time><h3 data-en="Commonsense Reasoning in Psychology">心理学中的常识推理</h3>
+            <small>EN</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/what-is-understanding.html">
+            <time datetime="2019-07-07">2019.07.07</time><h3 data-en="What Does It Mean to Understand?">什么是理解？</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/information-security-in-nlp.html">
+            <time datetime="2019-06-20">2019.06.20</time><h3 data-en="Information Security in Natural Language Processing">自然语言中的信息安全</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/nas-in-automl.html">
+            <time datetime="2019-06-15">2019.06.15</time><h3 data-en="Architecture Design in AutoML">自动机器学习中的架构设计</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/naive-python-2-berkeley-ray.html">
+            <time datetime="2019-05-18">2019.05.18</time><h3 data-en="Berkeley Ray vs. Native Python">Berkeley Ray 与原生 Python 的对比</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/constraint-is-free.html">
+            <time datetime="2018-10-17">2018.10.17</time><h3 data-en="Freedom Through Constraints">约束即解放</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/sqlite3-query-planing.html">
+            <time datetime="2018-09-04">2018.09.04</time><h3 data-en="How the SQLite3 Query Planner Works">SQLite3 查询器的工作原理</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
+          <li><a href="post/unknown-and-uncertainty.html">
+            <time datetime="2018-07-04">2018.07.04</time><h3 data-en="The Unknown and Uncertainty">未知与不确定性</h3>
+            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+          </a></li>
         </ul>
-    </div>
-    <div class="paragraph" style="background-color: rgb(255, 255, 255);padding: 10px;">
-        <h2 style="background-color:rgb(255, 255, 255);color: rgb(0, 0, 0);padding: 5px 1px 5px 2px;">Landscape</h2>
-        <ul style="columns: 3;-webkit-columns: 3;-moz-columns: 3;">
-            <li>
-                <img src="post/img/views/hangzhou_marathon.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/ms_1.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/ms_2.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/beautiful_cloud.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/grand_canal.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/jiaxing.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/yuehe.jpg" width="100%"/>
-            </li>
-            <li>
-                <img src="post/img/views/tianchi.jpg" width="100%"/>
-            </li>
-        </ul>
-    </div>
-    <hr/>
-    <div class="paragraph" style="background-color: rgb(255, 255, 255);padding: 10px;">
-        <p>
-            🌱 Hi, <a href="https://v.youku.com/v_show/id_XOTI5NjgyMTI0.html?spm=a2h0k.11417342.soresults.dtitle" style="color: rgb(33, 5, 160);"><b>world</b></a>!
-        </p>
-    </div>
+      </section>
+
+      <section class="page" id="books">
+        <div class="section-head"><h1 data-en="Books">书籍</h1></div>
+        <article class="feature book">
+          <figure>
+            <a class="zoom" href="static/img/works/book.jpg">
+              <img src="static/img/works/book.jpg" width="504" height="651" loading="lazy" alt="《大模型风控：技术原理与工程实践》封面" data-alt="Cover of Governing the LLM Era: The Evolution of AI Risk, Systems, and Teams">
+              <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+            </a>
+            <figcaption><a href="https://e.dangdang.com/touch/products/1901407847.html"><span data-en="View on Dangdang">在当当查看原书</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></figcaption>
+          </figure>
+          <div>
+            <div class="meta"><span data-en="China Machine Press">机械工业出版社</span><time datetime="2026-11" data-en="November 2026">2026 年 11 月</time></div>
+            <h2><span data-en="Governing the LLM Era: The Evolution of AI Risk, Systems, and Teams">大模型风控：</span><span data-en="">技术原理与工程实践</span></h2>
+            <p class="subtitle" lang="zh-CN">大模型风控：技术原理与工程实践</p>
+            <p class="authors"><span data-en="Dongxu Wang, Yuan Yuan, ">王东旭、袁瑗、</span><b data-en="Xiangji Zeng">曾祥极</b><span data-en=", Zhi Li, Yan Gao">、李治、高岩</span></p>
+            <p data-en="How do large models spot risks? When policies change, how do teams adapt their systems and measure the results? Across four parts and 11 chapters, we explore the algorithms behind risk detection, the systems that run them and the teams that build them.">大模型如何识别风险？审核规则变化时，工程团队怎样更新系统、检验效果？全书共 4 篇 11 章，从技术背景、算法、工程实践和团队分工四个角度讨论这些问题。</p>
+            <div class="meta"><span>ISBN 978-7-111-82435-0</span><span>¥99</span></div>
+            <details>
+              <summary data-en="Inside the book and publication details">四篇导读与出版信息</summary>
+              <p><b data-en="Context">背景</b> <span data-en="How have risks and regulatory requirements changed with the rise of large models? This part traces the evolution of risk management and maps internal and external threats.">从传统风控到大模型，风险类型和监管要求发生了哪些变化？这一篇梳理技术演进，分析系统内部和外部的风险。</span></p>
+              <p><b data-en="Algorithms">算法</b> <span data-en="The second part follows model development from data curation and training to safety alignment and evaluation.">从数据提纯、模型架构与训练，到安全对齐和能力评估，介绍风控模型的开发过程。</span></p>
+              <p><b data-en="Engineering">工程</b> <span data-en="The engineering chapters cover production infrastructure, risk management for agents, and the use of generative models to automate and improve governance.">介绍工业级风控系统的基础架构、智能体风控与生成式自动化治理，讨论系统上线后如何持续迭代。</span></p>
+              <p><b data-en="Teams">组织</b> <span data-en="The final part examines how these technical changes affect responsibilities, performance measures, training and team culture.">讨论技术变化如何影响团队分工、效能评估、人才培养与组织文化。</span></p>
+              <p class="fine"><span data-en="Cyberspace Security Technology Series, Beijing">网络空间安全技术丛书，北京</span><br>CIP 2026XK0429　<span data-en="CLC">中图分类号</span> TP18</p>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section class="page" id="events">
+        <div class="section-head"><h1 data-en="Events">活动</h1></div>
+        <article class="feature event">
+          <figure>
+            <a class="zoom" href="static/img/works/aicon.png">
+              <img src="static/img/works/aicon.png" width="841" height="318" loading="lazy" alt="AICon 全球人工智能开发与应用大会标志" data-alt="AICon conference logo">
+              <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+            </a>
+          </figure>
+          <div>
+            <div class="meta"><span data-en="AICon Beijing 2026">AICon 北京 2026</span><span data-en="Conference talk">专题演讲</span></div>
+            <h2><span data-en="How Ad Moderation Improves with Experience">广告风控为何越审越强？</span><br><span data-en="Lightweight Models and Review Agents">轻量基座与审核 Agent 的协同进化实践</span></h2>
+            <p class="authors" data-en="Xiangji Zeng, Senior Safety Specialist at Kuaishou">曾祥极，快手安全高级专家</p>
+            <p data-en="How can a model keep up with changing ad policies? In the AI × Industries track, I shared how we use a lightweight model for everyday reviews, turn policy changes into steps a review agent can follow, and feed verified cases back into training.">审核政策变了，如何让模型及时跟上？我在「产业智能化」专题中分享了快手的实践。轻量模型负责日常广告审核，审核 Agent 把新政策转成可执行的步骤，经过验证的案例再用于下一轮训练。</p>
+            <a class="action" href="https://aicon.infoq.cn/2026/beijing/presentation/7453"><span data-en="View the session">查看演讲详情</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <dialog aria-labelledby="caption">
+    <form method="dialog"><button aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <img alt="">
+    <p id="caption"></p>
+  </dialog>
 </body>
 </html>
