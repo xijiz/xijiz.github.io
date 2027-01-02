@@ -116,41 +116,54 @@
         <ol class="papers"></ol>
       </section>
       <section class="page" id="blog">
-        <div class="section-head"><h1 data-en="Blog">博客</h1></div>
-        <ul class="posts">
-          <li><a href="post/commonsense-reasoning-in-psychology.html">
-            <time datetime="2020-12-03">2020.12.03</time><h3 data-en="Commonsense Reasoning in Psychology">心理学中的常识推理</h3>
-            <small>EN</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/what-is-understanding.html">
-            <time datetime="2019-07-07">2019.07.07</time><h3 data-en="What Does It Mean to Understand?">什么是理解？</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/information-security-in-nlp.html">
-            <time datetime="2019-06-20">2019.06.20</time><h3 data-en="Information Security in Natural Language Processing">自然语言中的信息安全</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/nas-in-automl.html">
-            <time datetime="2019-06-15">2019.06.15</time><h3 data-en="Architecture Design in AutoML">自动机器学习中的架构设计</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/naive-python-2-berkeley-ray.html">
-            <time datetime="2019-05-18">2019.05.18</time><h3 data-en="Berkeley Ray vs. Native Python">Berkeley Ray 与原生 Python 的对比</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/constraint-is-free.html">
-            <time datetime="2018-10-17">2018.10.17</time><h3 data-en="Freedom Through Constraints">约束即解放</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/sqlite3-query-planing.html">
-            <time datetime="2018-09-04">2018.09.04</time><h3 data-en="How the SQLite3 Query Planner Works">SQLite3 查询器的工作原理</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-          <li><a href="post/unknown-and-uncertainty.html">
-            <time datetime="2018-07-04">2018.07.04</time><h3 data-en="The Unknown and Uncertainty">未知与不确定性</h3>
-            <small>中文</small><svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-          </a></li>
-        </ul>
+        <div class="blog-index">
+          <div class="section-head"><h1 data-en="Blog">博客</h1></div>
+          <ul class="posts">
+            <li><a href="#blog/commonsense-reasoning-in-psychology">
+              <time datetime="2020-12-03">2020.12.03</time><h3 data-en="Commonsense Reasoning in Psychology">心理学中的常识推理</h3>
+              <small>EN</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/what-is-understanding">
+              <time datetime="2019-07-07">2019.07.07</time><h3 data-en="What Does It Mean to Understand?">什么是理解？</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/information-security-in-nlp">
+              <time datetime="2019-06-20">2019.06.20</time><h3 data-en="Information Security in Natural Language Processing">自然语言中的信息安全</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/nas-in-automl">
+              <time datetime="2019-06-15">2019.06.15</time><h3 data-en="Architecture Design in AutoML">自动机器学习中的架构设计</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/naive-python-2-berkeley-ray">
+              <time datetime="2019-05-18">2019.05.18</time><h3 data-en="Berkeley Ray vs. Native Python">Berkeley Ray 与原生 Python 的对比</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/constraint-is-free">
+              <time datetime="2018-10-17">2018.10.17</time><h3 data-en="Freedom Through Constraints">约束即解放</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/sqlite3-query-planing">
+              <time datetime="2018-09-04">2018.09.04</time><h3 data-en="How the SQLite3 Query Planner Works">SQLite3 查询器的工作原理</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+            <li><a href="#blog/unknown-and-uncertainty">
+              <time datetime="2018-07-04">2018.07.04</time><h3 data-en="The Unknown and Uncertainty">未知与不确定性</h3>
+              <small>中文</small><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </a></li>
+          </ul>
+        </div>
+        <article class="reader" hidden>
+          <div class="post-bar">
+            <a class="action back" href="#blog">
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+              <span data-en="All posts">返回博客</span>
+            </a>
+            <div class="meta"><time></time><span></span></div>
+          </div>
+          <div class="post-content"></div>
+          <nav class="post-pager"></nav>
+        </article>
       </section>
 
       <section class="page" id="books">
@@ -201,6 +214,10 @@
         </article>
       </section>
     </main>
+    <footer>
+      <a href="#about">© Xiangji Zeng</a>
+      <nav></nav>
+    </footer>
   </div>
 
   <dialog aria-labelledby="caption">

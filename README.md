@@ -3,6 +3,19 @@
 Open `index.html` directly to preview the site. Links such as `#zh/books` and
 `#en/events` preserve both the language and the section.
 
+## Blog
+
+Each post opens inside the Blog tab, for example
+`#zh/blog/sqlite3-query-planing` or `#en/blog/sqlite3-query-planing/2-排序`.
+The language switch changes the site navigation and keeps the original article.
+
+The list in `index.html` supplies the order, dates and bilingual navigation titles.
+The reader loads only the selected `post/<slug>.js` file, including in local
+`file://` previews. These files contain trusted article HTML with image paths
+relative to the site root. Use a single `h1` and link to headings with
+`href="#heading-id"`. The reader adds the site route to these links.
+Keep the Markdown originals and the old `post/<slug>.html` redirects for bookmarks.
+
 ## Updating papers
 
 Run `python3 tools/import_scholar.py` from the repository root to merge new
