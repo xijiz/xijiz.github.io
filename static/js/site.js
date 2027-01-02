@@ -1,6 +1,4 @@
-const tabs = Array.from(document.querySelectorAll(".tabs a"));
-const footerNav = document.querySelector("footer nav");
-footerNav.replaceChildren(...tabs.map(tab => tab.cloneNode(true)));
+const tabs = document.querySelectorAll(".tabs a");
 const sections = Array.from(document.querySelectorAll("main > section"));
 const links = Array.from(document.querySelectorAll("a[href^='#']:not(.lang)"), link => ({
   link, page: link.hash.slice(1)
@@ -122,12 +120,11 @@ async function render() {
   document.querySelector(".blog-index").hidden = !!post;
   reader.hidden = !post;
   for (const item of links) item.link.href = "#" + lang + "/" + item.page;
-  for (const tab of [...tabs, ...footerNav.children]) {
+  for (const tab of tabs) {
     if (tab.hash.endsWith("/" + page.id)) tab.setAttribute("aria-current", "page");
     else tab.removeAttribute("aria-current");
   }
   document.querySelector(".tabs").setAttribute("aria-label", en ? "Sections" : "栏目");
-  footerNav.setAttribute("aria-label", en ? "Footer navigation" : "页尾导航");
   languageLink.href = "#" + (en ? "zh" : "en") + "/" + route + (post && anchor ? "/" + anchor : "");
   languageLink.lang = en ? "zh-CN" : "en";
   languageLink.setAttribute("aria-label", en ? "切换到中文" : "Switch to English");
