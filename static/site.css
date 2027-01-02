@@ -61,7 +61,7 @@ header { min-height: 86px; border-bottom: 1px solid var(--line); gap: clamp(30px
 }
 .intro p { font-size: 17px; line-height: 1.95; margin-top: 22px; max-width: 32em; text-wrap: balance; }
 .intro .contacts { margin-top: 28px; }
-canvas { display: block; width: 100%; aspect-ratio: 520/330; }
+.intro canvas { display: block; width: 100%; aspect-ratio: 520/330; touch-action: pan-y pinch-zoom; }
 .overview { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 8%; }
 .overview h2 { padding-bottom: 17px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
 .overview li, .news a { display: flex; align-items: center; gap: 17px; }
@@ -250,7 +250,7 @@ dialog button {
   .mark { width: 34px; }
   .tabs { gap: 0; justify-content: space-between; width: 100%; order: 3; height: 56px; border-bottom: 1px solid var(--line); }
   .intro { position: relative; display: block; padding: 42px 0; }
-  .intro canvas { position: absolute; width: min(40%, 170px); top: 26px; right: 0; pointer-events: none; }
+  .intro canvas { position: absolute; width: min(40%, 170px); top: 26px; right: 0; }
   .intro h1 { font-size: 39px; }
   .intro h1 span { display: block; width: max-content; font-size: 24px; margin: 4px 0 0; }
   .intro p { max-width: none; margin-top: 19px; font-size: 16px; line-height: 1.8; text-wrap: pretty; }

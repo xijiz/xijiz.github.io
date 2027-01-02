@@ -13,7 +13,6 @@ const images = Array.from(document.querySelectorAll("[data-alt]"), image => ({
 }));
 const languageLink = document.querySelector(".lang");
 const dialog = document.querySelector("dialog");
-const drawing = document.querySelector("canvas");
 const reader = document.querySelector(".reader");
 const content = reader.querySelector(".post-content");
 const posts = Array.from(document.querySelectorAll(".posts a"), link => ({
@@ -194,6 +193,4 @@ dialog.addEventListener("click", event => {
 });
 window.addEventListener("hashchange", render);
 render();
-new ResizeObserver(() => {
-  if (drawing.clientWidth) drawArt(drawing);
-}).observe(drawing);
+initSurface(document.querySelector(".intro canvas"));
